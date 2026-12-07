@@ -1,6 +1,6 @@
 version: 1
 channel: development
-generatedAt: 2026-11-30T15:29:57.920Z
+generatedAt: 2026-12-07T15:18:00.979Z
 validatedBy: null
 contracts:
   "@cosmic-arcana/sdk": 0.1.1
@@ -15,10 +15,10 @@ services:
   tarot-service-api:
     repository: Cosmic-Arcana/tarot-service-api
     image: ghcr.io/cosmic-arcana/tarot-service-api
-    digest: sha256:04f7b578fafb7f83b9bfefa2516ac2cef715cd3591587b89958d000a2826f0fa
+    digest: sha256:422a9fd4317964a10e9d645492f203df379b57c1e991bf98df9352d6abd73593
     commit: 225f17c8b47201a361fb606053a64fd133d05f7b
     tier: flow
-    updatedAt: 2026-11-30T15:24:21.876Z
+    updatedAt: 2026-12-07T15:18:00.978Z
   ai-service-api:
     repository: Cosmic-Arcana/ai-service-api
     image: ghcr.io/cosmic-arcana/ai-service-api
