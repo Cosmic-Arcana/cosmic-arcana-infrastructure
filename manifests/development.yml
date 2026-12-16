@@ -1,9 +1,9 @@
 version: 1
 channel: development
-generatedAt: 2026-12-10T23:39:30.954Z
-validatedBy: https://github.com/Cosmic-Arcana/cosmic-arcana-infrastructure/actions/runs/48674492169
+generatedAt: 2026-12-16T22:30:15.607Z
+validatedBy: https://github.com/Cosmic-Arcana/cosmic-arcana-infrastructure/actions/runs/49921385557
 contracts:
-  "@cosmic-arcana/sdk": 0.1.3
+  "@cosmic-arcana/sdk": 0.1.4
 services:
   history-service-api:
     repository: Cosmic-Arcana/history-service-api
@@ -47,4 +47,4 @@ services:
     commit: 72a5f1503c291a17c6c01ad02488db8297950532
     tier: liveness
     updatedAt: 2026-10-27T21:30:22.215Z
-promotedAt: 2026-12-10T23:48:17.463Z
+promotedAt: 2026-12-16T22:36:49.225Z
