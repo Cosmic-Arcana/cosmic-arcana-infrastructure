@@ -1,9 +1,9 @@
 version: 1
 channel: development
-generatedAt: 2026-12-16T22:51:32.822Z
+generatedAt: 2026-12-16T23:54:17.683Z
 validatedBy: null
 contracts:
-  "@cosmic-arcana/sdk": 0.1.4
+  "@cosmic-arcana/sdk": 0.1.5
 services:
   history-service-api:
     repository: Cosmic-Arcana/history-service-api
