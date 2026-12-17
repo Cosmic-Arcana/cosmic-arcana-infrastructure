@@ -1,6 +1,6 @@
 version: 1
 channel: development
-generatedAt: 2026-12-17T00:00:47.045Z
+generatedAt: 2026-12-17T22:39:41.616Z
 validatedBy: null
 contracts:
   "@cosmic-arcana/sdk": 0.1.5
@@ -22,10 +22,10 @@ services:
   ai-service-api:
     repository: Cosmic-Arcana/ai-service-api
     image: ghcr.io/cosmic-arcana/ai-service-api
-    digest: sha256:b18471dcbd83dfdcf25615f12800ed93093de2a08544c6498ed107ed68d9ab0d
-    commit: 5d1fd7e6c6873e658811461186c75ba0133b33b1
+    digest: sha256:c8356bae276a96f4ca3209b53211515cfdf237f83fc48805e8c2e32ba5b28971
+    commit: 8ec17d941a0d25b8e0cc589898761b3e0e8f8180
     tier: liveness
-    updatedAt: 2026-12-16T22:41:13.079Z
+    updatedAt: 2026-12-17T22:39:41.616Z
   mcp-service-api:
     repository: Cosmic-Arcana/mcp-service-api
     image: ghcr.io/cosmic-arcana/mcp-service-api
