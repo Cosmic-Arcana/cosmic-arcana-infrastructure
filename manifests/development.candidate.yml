@@ -1,6 +1,6 @@
 version: 1
 channel: development
-generatedAt: 2026-12-17T22:39:41.616Z
+generatedAt: 2026-12-17T22:39:59.840Z
 validatedBy: null
 contracts:
   "@cosmic-arcana/sdk": 0.1.5
@@ -43,7 +43,7 @@ services:
   nasa-service-api:
     repository: Cosmic-Arcana/nasa-service-api
     image: ghcr.io/cosmic-arcana/nasa-service-api
-    digest: sha256:2aa09016c8b5261bd280b76f6e725deee6ae415a4ef7f23dfdaf0d8979564ca6
-    commit: 14589d13246fff89c76d913e21c6970dae982f8e
+    digest: sha256:c3bdfd324775b270a645332cd4d8b5bbf0d63ac2b7386415b91bcbb57dcf16f3
+    commit: b06a68cc549802d25ee91af34d62c45696b25e45
     tier: liveness
-    updatedAt: 2026-12-16T22:40:42.718Z
+    updatedAt: 2026-12-17T22:39:59.840Z
